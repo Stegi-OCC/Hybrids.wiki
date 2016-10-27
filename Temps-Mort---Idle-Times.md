@@ -4,15 +4,15 @@
 
 Το Temps Mort/Idle Times αφηγείται την ιστορία του κινήτρου πέντε μελών μιας οικογένειας για την αυτοκτονία μιας έκτης, πατριαρχικής φιγούρας με έναν τυπικά αποστασιοποιημένο τρόπο, εμπνευσμένο από τους κλασικούς ζωγράφους και με τη χρήση της διαδραστικότητας ως νύξης –ή ως διερεύνησης εντός– αυτού του παράξενου χρονικού στρώματος.
 
-Σκηνοθεσία, συγγραφή, εικόνες από υπολογιστή (CGI) και post-production: Alex Verhaest 
-Κύριος βοηθός στο post-production και τη σύνθεση: Dustin Kershaw 
-Γενική βοήθεια: Sam Monballiu 
-Σύμβουλος σχεδιασμού αλληλεπίδρασης: Bas Withagen 
-Καταγραφή σε HTML: Jean Joskin & Present Plus 
-Ήχος: Sonogents & Wouter Verhulst 
-Styling: Barbara Berends 
-Styling πιάτων: Claartje Lindhout 
-Ηθοποιοί: Hélène Devos, Mieke Versyp, Dolores Bouckaert, Angelo Tijssens, Pieter Genard
+- Σκηνοθεσία, συγγραφή, εικόνες από υπολογιστή (CGI) και post-production: Alex Verhaest 
+- Κύριος βοηθός στο post-production και τη σύνθεση: Dustin Kershaw 
+- Γενική βοήθεια: Sam Monballiu 
+- Σύμβουλος σχεδιασμού αλληλεπίδρασης: Bas Withagen 
+- Καταγραφή σε HTML: Jean Joskin & Present Plus 
+- Ήχος: Sonogents & Wouter Verhulst 
+- Styling: Barbara Berends 
+- Styling πιάτων: Claartje Lindhout 
+- Ηθοποιοί: Hélène Devos, Mieke Versyp, Dolores Bouckaert, Angelo Tijssens, Pieter Genard
 
 ## Alex Verhaest (BE)
 
@@ -28,15 +28,15 @@ The title Temps Mort/Idle Times is devised from the continuous feeling of missin
 
 Temps Mort/Idle Times tells the story of the motive of five family members for the suicide of a sixth patriarchal figure in a formally alienating way, inspired by classical painters, and utilising interactivity as an allusion to – or an inquiry into – this strange temporal layer.
 
-Direction, writing, CGI and post-production: Alex Verhaest 
-Senior post-production assistance and compositing: Dustin Kershaw 
-Overall assistance: Sam Monballiu 
-Interaction design advisor: Bas Withagen 
-Recoding to HTML: Jean Joskin & Present Plus 
-Sound: Sonogents & Wouter Verhulst 
-Styling: Barbara Berends 
-Foodstyling: Claartje Lindhout 
-Actors: Hélène Devos, Mieke Versyp, Dolores Bouckaert, Angelo Tijssens, Pieter Genard
+- Direction, writing, CGI and post-production: Alex Verhaest 
+- Senior post-production assistance and compositing: Dustin Kershaw 
+- Overall assistance: Sam Monballiu 
+- Interaction design advisor: Bas Withagen 
+- Recoding to HTML: Jean Joskin & Present Plus 
+- Sound: Sonogents & Wouter Verhulst 
+- Styling: Barbara Berends 
+- Foodstyling: Claartje Lindhout 
+- Actors: Hélène Devos, Mieke Versyp, Dolores Bouckaert, Angelo Tijssens, Pieter Genard
 
 ## Alex Verhaest (BE)
 
