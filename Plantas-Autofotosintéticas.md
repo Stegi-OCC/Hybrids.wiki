@@ -28,7 +28,7 @@
 - Rodrigo Ayala
 - Marcela Armas
 
-## Gilberto Esparza
+## Gilberto Esparza (MX)
 
 Γεννήθηκε στην Αγουασκαλιέντες του Μεξικού το 1975. Το έργο του παρουσιάζει μια στενή συνάφεια μεταξύ βιολογίας, μηχανικής και ρομποτικής στη διασταύρωση μεταξύ τέχνης, επιστήμης και των τρόπων με τους οποίους οραματιζόμαστε το μέλλον. Εργάζεται πάνω στην ανάπτυξη νέων υβριδικών οργανισμών, σε αναζήτηση συμβιωτικών σχέσεων μεταξύ τεχνολογίας, ανθρώπινης κοινωνίας και φύσης. Έχει συνεργαστεί με ερευνητικά κέντρα όπως το Πανεπιστήμιο της Καρθαγένης, το CINVESTAV, τα Ινστιτούτα Μηχανικής, Αστρονομίας και Οικολογίας του Εθνικού Αυτόνομου Πανεπιστημίου του Μεξικού και το Εθνικό Πολυτεχνικό Ινστιτούτο του Πανεπιστημίου του Γκουαναχουάτο. Έχει τιμηθεί με το βραβείο VIDA 09 Λατινοαμερικανικής Παραγωγής και με το δεύτερο βραβείο VIDA 13 από το Ίδρυμα Τηλεφωνίας της Ισπανίας. Επίσης, τιμήθηκε με εύφημο μνεία στην Ars Electronica του Λιντς το 2013 και με τo βραβείο Χρυσή Νίκη στην Ars Electronica, Hybrid Art 2015. Αυτή την περίοδο, είναι μέλος του Εθνικού Οργανισμού Δημιουργών Τέχνης του Μεξικού.
 
@@ -65,6 +65,6 @@ Collaborators:
 - Rodrigo Ayala
 - Marcela Armas
 
-## Gilberto Esparza
+## Gilberto Esparza (MX)
 
 He was born in Aguascalientes, Mexico, in 1975. His work involves a close correspondence between biology, engineering and robotics at the intersection between art, science and the ways in which we imagine the future. He works on the development of new hybrid organisms in search of symbiotic relationships between technology, human society and nature. He has collaborated with research centers such as University of Cartagena; CINVESTAV; Institute of Engineering, Astronomy Institute, and Ecology Institute of UNAM; National Polytechnic Institute, University of Guanajuato. He received the award for Latin American Production VIDA 09 and second prize VIDA 13 from Telefonica Foundation of Spain. Also he was awarded with the honorific mention in Ars Electronica, Linz Austria 2013, and Golden Nica in Prix Ars Electronica, Hybrid Art 2015. He is currently member of the National System of Art Creators in Mexico.
