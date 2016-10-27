@@ -22,7 +22,7 @@ Hybrids explores the concept of hybridism—the mixing of different media and id
 
 ## Works and participating artists
 
-* A Ship Adrift / James Bridle (UK)
+* [[A Ship Adrift|A-Ship-Adrift]] / James Bridle (UK)
 * Body Paint / Exonemo (JP)
 * Fifty Sisters / Jon McCornack
 * Hare´s Blood + / Klaus Spiess (AT) and Lucie Strecker (DE) 
