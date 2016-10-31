@@ -9,7 +9,21 @@
 
 ## Έργα και συμμετέχοντες καλλιτέχνες
 
-%%%
+- [[A Ship Adrift|A-Ship-Adrift]] / James Bridle (UK)
+- [[Body Paint|Body-Paint]] / Exonemo (JP)
+- [[Fifty Sisters|Fifty-Sisters]] / Jon McCornack
+- [[Hare´s Blood +|Hare´s-Blood--]] / Klaus Spiess (AT) και Lucie Strecker (DE) 
+- [[Inhibition|Inhibition]] / Marinos Koutsomichalis (GR)
+- [[Loophole for all|Loophole-for-all]] / Paolo Cirio (IT)
+- [[Material Speculation: ISIS 2015 – 2016|Material-Speculation:-ISIS-2015-–-2016]] / Μorehshin Allahyari (IR)
+- [[Memory Overlay|Memory-Overlay]] / Afroditi Psarra (GR) και Marilena Georgantzi (GR)
+- [[Myconnect|Myconnect]] / Saša Spačal (SI), Anil Podgornik (SI), Mirjan Švagelj (SI) 
+- [[Newstweek|Newstweek]] / Julian Oliver (DE) και Daniil Vasiliev (RU)  
+- [[Plantas Autofotosintéticas|Plantas-Autofotosintéticas ]] / Gilberto Esparza (MX)
+- [[Shadowgram|Shadowgram]] / Ars Electronica Linz
+- [[Social Soul|Social-Soul]] / Lauren McCarthy (US), Kyle McDonald (US)
+- [[Temps Mort ∕ Idle Times|Temps-Mort-∕-Idle-Times]] / Alex Verhaest (BE) 
+- [[Third Quarterly Report|Third-Quarterly-Report]] / Manu Luksch (AT)
 
 
 # [Hybrids](http://www.sgt.gr/eng/SPG1745/): On the borderline between Art and Technology
@@ -22,18 +36,19 @@ Hybrids explores the concept of hybridism—the mixing of different media and id
 
 ## Works and participating artists
 
-* [[A Ship Adrift|A-Ship-Adrift]] / James Bridle (UK)
-* Body Paint / Exonemo (JP)
-* Fifty Sisters / Jon McCornack
-* Hare´s Blood + / Klaus Spiess (AT) and Lucie Strecker (DE) 
-* Inhibition / Marinos Koutsomichalis (GR)
-* Loophole for all / Paolo Cirio (IT)
-* Material Speculation: ISIS 2015 – 2016 / Morehshin Allahyari (IR)
-* Memory Overlay und Wearable Narratives / Afroditi Psarra (GR) and Marilena Georgantzi (GR)
-* Myconnect / Saša Spačal (SI), Anil Podgornik (SI), Mirjan Švagelj (SI) 
-* Newstweek / Julian Oliver (DE) and Daniil Vasiliev (RU)  
-* Plantas Autofotosintéticas / Gilberto Esparza (MX)
-* Shadowgram (Installation) / Ars Electronica Linz
-* Social Soul / Lauren McCarthy (US), Kyle McDonald (US)
-* Temps Mort / Idle Times / Alex Verhaest (BE) 
-* Third Quarterly Report / Manu Luksch (AT)
+
+- [[A Ship Adrift|A-Ship-Adrift]] / James Bridle (UK)
+- [[Body Paint|Body-Paint]] / Exonemo (JP)
+- [[Fifty Sisters|Fifty-Sisters]] / Jon McCornack
+- [[Hare´s Blood +|Hare´s-Blood--]] / Klaus Spiess (AT) and Lucie Strecker (DE) 
+- [[Inhibition|Inhibition]] / Marinos Koutsomichalis (GR)
+- [[Loophole for all|Loophole-for-all]] / Paolo Cirio (IT)
+- [[Material Speculation: ISIS 2015 – 2016|Material-Speculation:-ISIS-2015-–-2016]] / Μorehshin Allahyari (IR)
+- [[Memory Overlay|Memory-Overlay]] / Afroditi Psarra (GR) and Marilena Georgantzi (GR)
+- [[Myconnect|Myconnect]] / Saša Spačal (SI), Anil Podgornik (SI), Mirjan Švagelj (SI) 
+- [[Newstweek|Newstweek]] / Julian Oliver (DE) and Daniil Vasiliev (RU)  
+- [[Plantas Autofotosintéticas|Plantas-Autofotosintéticas ]] / Gilberto Esparza (MX)
+- [[Shadowgram|Shadowgram]] / Ars Electronica Linz
+- [[Social Soul|Social-Soul]] / Lauren McCarthy (US), Kyle McDonald (US)
+- [[Temps Mort ∕ Idle Times|Temps-Mort-∕-Idle-Times]] / Alex Verhaest (BE) 
+- [[Third Quarterly Report|Third-Quarterly-Report]] / Manu Luksch (AT)
