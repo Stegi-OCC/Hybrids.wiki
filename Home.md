@@ -1,4 +1,4 @@
-# [Υβρίδια](http://www.sgt.gr/gre/SPG1745/)
+# [Υβρίδια](http://www.sgt.gr/gre/SPG1745/): Στα όρια Τέχνης και Τεχνολογίας
 
 Θέλετε να δείτε την επιστήμη να συναντά την τέχνη; Τεχνολογία, ακτιβισμός και ποπ κουλτούρα συμβαδίζουν στη νέα έκθεση που πραγματοποιεί η Στέγη σε συνεργασία με το καινοτόμο ερευνητικό
 και πολιτιστικό κέντρο νέων μέσων Ars Electronica του Linz.
@@ -12,7 +12,7 @@
 %%%
 
 
-# [Hybrids](http://www.sgt.gr/eng/SPG1745/)
+# [Hybrids](http://www.sgt.gr/eng/SPG1745/): On the borderline between Art and Technology
 
 Want to see science meet art? Technology, activism and pop culture proceed hand in hand in this new exhibition staged by the OCC in collaboration with Ars Electronica, the innovative research and new media cultural centre from Linz, Austria.
 
