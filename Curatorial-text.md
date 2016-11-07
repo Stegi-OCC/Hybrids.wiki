@@ -1,6 +1,7 @@
-# Υβρίδια, Ars Electronica Linz @ Στέγη Ιδρύματος Ωνάση
+# Κείμενο επιμελητή
+## Υβρίδια, Ars Electronica Linz @ Στέγη Ιδρύματος Ωνάση
 
-της Manuela Naveau
+_της Manuela Naveau_
 
  
 Αυτή είναι η πρώτη ολοκληρωμένη έκθεση που διοργανώνει ποτέ η Ars Electronica Linz, για να παρουσιάσει καλλιτεχνικές θέσεις πάνω σε αυτό το τόσο επίκαιρο θέμα. Η έκθεση Υβρίδια, που σχεδιάστηκε σε συνεργασία με τη Στέγη του Ιδρύματος Ωνάση, συνίσταται από 16 ξεχωριστές εκδηλώσεις καλλιτεχνικού προβληματισμού, θέσεις και διαδικασίες, αντικείμενα και έργα τέχνης, εργαστήρια και παρουσιάσεις – όλα τους υβρίδια, ένα προς ένα. Η έκθεση διαρκεί από τις 7 Νοεμβρίου 2016 έως τις 15 Ιανουαρίου 2017. Ο όρος υβρίδια συνδέεται επίσης και με το στήσιμο της έκθεσης, καθώς έγινε προσπάθεια δημιουργίας ενός χώρου που να διευκολύνει την εμπειρία ακριβώς αυτών των φαινομένων, ενός χώρου που να επιδεικνύει έργα με αποτελεσματικό τρόπο, να καθιστά δυνατές τις διαδικασίες εργασίας και να επιτρέπει τη συμμετοχή, ενδυναμώνοντας έτσι μια κοινή προσπάθεια για την απόκτηση καλύτερης κατανόησης του κόσμου μας.
@@ -16,3 +17,20 @@
 > «Φτάσαμε σε ένα σημείο στο χρόνο, στο οποίο μεγάλο μέρος της πολιτιστικής μας κληρονομιάς έχει καταστεί αστήρικτο. Μια νέα εποχή έχει ανατείλει. Και το πρόβλημα με μια μεταβολή προτύπου είναι ότι τα νέα πρότυπα απαιτούν ένα νέο τύπο γλώσσας. Οι παλιές μεταφορές δεν λειτουργούν πλέον.» – Robert Adrian X
 
 _*Από το 2013, η Χρυσή Νίκη στην κατηγορία ΥΒΡΙΔΙΑ απονέμεται σε διετή βάση._
+
+# Curatorial text
+## HYBRIDS, Ars Electronica Linz @ Onassis Cultural Foundation
+
+_by Manuela Naveau_
+
+This is the first comprehensive exhibition that Ars Electronica Linz has ever staged to showcase artistic positions on this very timely topic. HYBRIDS, designed in collaboration with the Onassis Cultural Centre-Athens, features 16 extraordinary manifestations of artistic considerations, positions and processes, artifacts and works, workshops and presentations—hybrids one and all. The show runs from November 7, 2016 to January 15, 2017. Hybrid also applies to the exhibition setting, an attempt to create a space that facilitates experiencing precisely these phenomena, one that effectively displays works, enables working processes and permits participation, and thereby fosters a joint endeavor to gain a better understanding of our world.
+
+> “Nobody knows what it’s all about. You can’t look to authors of the past to ascertain where things will be headed in the future. On this matter, Hegel has nothing to say—after all, you can’t trust people who never even used a telephone. The simultaneity that we have now, this is totally new.” – Robert Adrian X
+
+The Prix Ars Electronica, a competition staged annually by Ars Electronica Linz, has included a Hybrid category since 2007. (Since 2013 the Golden Nica in the HYBRID category is awarded on a biennial basis.) The backstory: Insinuation into the world of Digital Art of more and more computer-supported artistic methods and artifacts that were of such a processual nature and took such a significantly interdisciplinary approach entailing other genres such as performance, theater, music, film, architecture and, most significantly, fields of the natural sciences, and which constituted noteworthy achievements but evaded attribution to the extant Prix categories. In Hybrid, the accent is on merging different media and genres into new forms of artistic expression, on crossing the boundaries between art and research, on social and political commitment and activism, as well as on reconnoitering pop cultural realms.
+
+When we speak of “hybrid” and “hybrid works” in conjunction with our Athens exhibition, then we can generally describe what we mean in terms of interdisciplinarity and remix, that which is processual and simultaneous. More profound consideration of the works reveals three categories: Hybrid Realities focuses, first and foremost, on the simultaneity of systems; Mankind & Utopia investigates the nexus of art and science; and Hybrid remixed features the forms of social critique that emerge when art goes angling in foreign waters and hosts the odd meet & greet of elements that rarely get together for such encounters.
+
+So, what does it mean if art enters into a liaison with other disciplines? When artists with no qualms about dealing with non-artists do things like scrutinize scientific experiments, delve into other markets, or even instructively run a faux con game on the home turf of the business world’s profiteers? What are the contents of our understanding of artistic “works” and their spaces? What does collaboration mean in this context and what influence does it have on authorship? Don’t these new approaches also necessitate new definitions and taxonomies, or even a new language, and ultimately a new way of looking at our world?
+
+> “We’ve arrived at a point in time at which much of our cultural heritage has become untenable. A new age has dawned. And the problem with a paradigm shift is that the new paradigms require a new type of language. The old metaphors don’t work anymore.” – Robert Adrian X
